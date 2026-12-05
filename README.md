@@ -1,6 +1,3 @@
-# MCBE_TPS_command_behavior_packet
-用行为包实现在游戏内查询TPS，而非第三方插件加载器的插件。
-
 # TPS 指令行为包
 
 一个 Minecraft 基岩版（Bedrock）脚本 API 行为包，在聊天框输入 `/tps` 即可查看服务器当前 TPS（每秒 tick 数）与 MSPT（每 tick 毫秒数）。
