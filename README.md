@@ -1,3 +1,5 @@
+# ps：此包由AI进行开发，如对此类生成内容感到介意请谨慎下载。
+
 # TPS 指令行为包
 
 一个 Minecraft 基岩版（Bedrock）脚本 API 行为包，在聊天框输入 `/tps` 即可查看服务器当前 TPS（每秒 tick 数）与 MSPT（每 tick 毫秒数）。
