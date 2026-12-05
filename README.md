@@ -14,8 +14,7 @@
 
 本包**不会禁用 Xbox 成就**，因为：
 
-1. 仅使用**稳定版** `@minecraft/server` API（`2.1.0`），**无需**开启「Beta APIs」实验性玩法。
-2. 命令设置了 `cheatsRequired: false`，执行 `/tps` **无需开启作弊**。
+仅使用**稳定版** `@minecraft/server` API（`2.1.0`），**无需**开启「Beta APIs」实验性玩法。
 
 > 注意：不要把依赖改为带 `-beta` 的版本，也不要手动为世界开启任何实验性玩法，否则会破坏成就。
 
