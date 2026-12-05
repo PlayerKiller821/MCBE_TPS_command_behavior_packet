@@ -1,0 +1,2 @@
+# MCBE_TPS_command_behavior_packet
+用行为包实现在游戏内查询TPS，而非第三方插件加载器的插件。
